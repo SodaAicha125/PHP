@@ -1,0 +1,134 @@
+/* style_theme.css */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background-color: #f4f6f9;
+    color: #2c3e50;
+    padding: 40px 20px;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+}
+
+.container {
+    max-width: 500px;
+    width: 100%;
+    background-color: #ffffff;
+    border-radius: 12px;
+    padding: 30px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+}
+
+h1 {
+    text-align: center;
+    color: #1a2b4c;
+    font-size: 24px;
+    margin-bottom: 25px;
+}
+
+h2 {
+    color: #2c3e50;
+    font-size: 18px;
+    border-bottom: 2px solid #4a90e2;
+    padding-bottom: 8px;
+    margin-bottom: 15px;
+}
+
+form {
+    margin-bottom: 20px;
+}
+
+label {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 8px;
+    color: #34495e;
+    font-size: 14px;
+}
+
+select {
+    width: 100%;
+    padding: 12px;
+    font-size: 15px;
+    border: 1px solid #dcdfe6;
+    border-radius: 8px;
+    background-color: #fafbfc;
+    color: #2c3e50;
+    cursor: pointer;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+    appearance: none;
+    background-image: url("data:image/svg+xml;charset=UTF-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%234a90e2' d='M7 10l5 5 5-5z'/%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: right 12px center;
+    background-size: 18px;
+}
+
+select:hover {
+    border-color: #4a90e2;
+}
+
+select:focus {
+    outline: none;
+    border-color: #4a90e2;
+    box-shadow: 0 0 0 3px rgba(74, 144, 226, 0.15);
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+    margin-top: 10px;
+    font-size: 15px;
+    font-weight: 600;
+    color: #ffffff;
+    background-color: #4a90e2;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+button:hover {
+    background-color: #357abd;
+}
+
+.resultats {
+    margin-top: 25px;
+}
+
+.resultats ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.resultats li {
+    margin-bottom: 10px;
+}
+
+.resultats li a {
+    display: block;
+    padding: 12px 15px;
+    background-color: #f0f5ff;
+    border: 1px solid #dce8fb;
+    border-radius: 8px;
+    color: #2c5282;
+    text-decoration: none;
+    font-size: 14px;
+    transition: background-color 0.2s ease, transform 0.15s ease;
+}
+
+.resultats li a:hover {
+    background-color: #e1ecfd;
+    transform: translateX(4px);
+}
+
+.aucun {
+    text-align: center;
+    color: #9aa5b1;
+    font-style: italic;
+    padding: 20px 0;
+}

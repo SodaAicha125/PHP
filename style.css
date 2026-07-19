@@ -1,0 +1,115 @@
+/* style.css - Banque Documentaire ESMT */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background-color: #f4f6f8;
+    color: #2c3e50;
+    line-height: 1.6;
+}
+
+/* Menu de navigation */
+#menu {
+    background-color: #0d4f7a;
+    padding: 0;
+}
+
+#menu ul {
+    list-style: none;
+    display: flex;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+#menu ul li {
+    margin: 0;
+}
+
+#menu ul li a {
+    display: block;
+    color: #ffffff;
+    text-decoration: none;
+    padding: 15px 25px;
+    font-weight: 500;
+    transition: background-color 0.2s ease;
+}
+
+#menu ul li a:hover {
+    background-color: #1a9b8e;
+}
+
+/* Titres et contenu */
+h1 {
+    text-align: center;
+    color: #0d4f7a;
+    margin-top: 40px;
+    font-size: 28px;
+}
+
+p {
+    text-align: center;
+    max-width: 600px;
+    margin: 20px auto;
+    color: #555;
+    font-size: 16px;
+}
+
+.services{
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    margin:40px;
+}
+
+.carte {
+  background: #ffffff;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  max-width: 300px;
+  font-family: sans-serif;
+  text-align: center;
+}
+
+.carte h3 {
+  margin: 0;
+  color: #333;
+}
+
+.carte p {
+  color: #666;
+  font-size: 0.9rem;
+  margin-top: 10px;
+}
+
+/* Style du bouton */
+.carte button {
+  background-color: #007bff;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.carte button:hover {
+  background-color: #0056b3;
+}
+img {
+    width: 1000px;
+    display: block;
+    margin: 20px auto;
+}
+footer{
+    margin-top:50px;
+    background:#0b5c8e;
+    color:white;
+    text-align:center;
+    padding:15px;
+}
